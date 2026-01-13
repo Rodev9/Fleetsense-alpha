@@ -1,0 +1,6 @@
+Academic / Experimental License
+
+This project is intended for academic and experimental use only.
+Commercial use is not permitted without explicit authorization.
+
+© 2026 FleetSense-alpha

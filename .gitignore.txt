@@ -1,0 +1,55 @@
+# =========================
+# OS / Editor
+# =========================
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# =========================
+# Python / Backend
+# =========================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+*.log
+
+# Env files
+.env
+backend/.env
+mobile/.env
+
+# SQLite / DB
+*.db
+*.sqlite
+*.sqlite3
+
+# =========================
+# Node / React Native / Expo
+# =========================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Expo
+.expo/
+.expo-shared/
+web-build/
+
+# React Native
+android/.gradle/
+android/app/build/
+ios/Pods/
+ios/build/
+
+# =========================
+# Misc
+# =========================
+*.pem
+*.key
